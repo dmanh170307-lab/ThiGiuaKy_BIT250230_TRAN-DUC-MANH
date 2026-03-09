@@ -1,0 +1,7 @@
+a=float(input("a=: "))
+b=float(input("b=: "))
+c=float(input("c=: "))
+so_lon_nhat=max(a,b,c)
+so_nho_nhat=min(a,b,c)
+print(f"số lớn nhất là {so_lon_nhat}")
+print(f"số nhỏ nhất là {so_nho_nhat} ")
